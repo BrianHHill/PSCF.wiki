@@ -1,7 +1,9 @@
-ICPL= Infrastructure and Construction Project Leadership capability.
+**ICPL= Infrastructure and Construction Project Leadership capability.**
+
+The following capability sections are set out in greater detail within each capability page.
 
 # Capability:Definition
-**Lead in the public sector environment:** Deliver infrastructure that promotes the public good. Meet statutory obligations and community expectations regarding public sector transparency, probity and social responsibility.
+**[Lead in the public sector environment](https://github.com/BrianHHill/PSCF/wiki/Lead-in-the-Public-Sector-Environment)** Deliver infrastructure that promotes the public good. Meet statutory obligations and community expectations regarding public sector transparency, probity and social responsibility.
 
 **Apply strategic foresight:** Anticipate and respond dynamically to changes in technology, markets, and the economic, political and social environment. Seek, support and implement innovative solutions to infrastructure needs.
 
